@@ -1,0 +1,3 @@
+source_name,format,expected_records
+sample-source,csv,3
+reference-source,csv,2

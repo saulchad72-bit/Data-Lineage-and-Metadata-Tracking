@@ -1,0 +1,5 @@
+source,target
+raw.orders,stg.orders
+stg.orders,mart.sales
+raw.customers,stg.customers
+stg.customers,mart.sales

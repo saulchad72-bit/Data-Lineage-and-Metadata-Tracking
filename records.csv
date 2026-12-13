@@ -1,0 +1,4 @@
+record_id,source_dataset,target_dataset,event_time,batch_id
+R001,K001,value-a,2026-01-01T09:00:00Z,batch-001
+R002,K002,value-b,2026-01-01T09:05:00Z,batch-001
+R003,K003,value-c,2026-01-01T09:10:00Z,batch-001

@@ -1,0 +1,7 @@
+services:
+  portfolio-pipeline:
+    build: .
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: python cli.py

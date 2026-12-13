@@ -1,0 +1,3 @@
+record_id,business_key,event_time
+BAD001,,2026-01-01T00:00:00Z
+BAD002,K200,not-a-timestamp

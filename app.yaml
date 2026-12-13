@@ -1,0 +1,8 @@
+project: data-lineage-tracker
+environment: dev
+batch_size: 500
+input_path: data/sample.csv
+output_path: output.json
+validation:
+  reject_missing_keys: true
+  preserve_rejected_rows: true

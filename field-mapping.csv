@@ -1,0 +1,4 @@
+source_field,target_field
+source_dataset,business_key
+target_dataset,business_value
+event_time,event_timestamp

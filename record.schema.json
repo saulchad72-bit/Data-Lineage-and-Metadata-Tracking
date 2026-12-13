@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data-lineage-tracker input record",
+  "type": "object",
+  "required": [
+    "source_dataset"
+  ],
+  "properties": {
+    "source_dataset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_dataset": {
+      "type": [
+        "string",
+        "number",
+        "integer",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,3 @@
+record_id,business_key,event_time,arrival_time
+L001,K300,2026-01-01T00:00:00Z,2026-01-01T00:10:00Z
+L002,K301,2025-12-31T23:59:00Z,2026-01-01T00:20:00Z
